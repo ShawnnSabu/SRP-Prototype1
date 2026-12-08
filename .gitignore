@@ -1,0 +1,7 @@
+node_modules/
+dist/
+session_recordings/
+public/models/face_landmarker.task
+public/models/wasm/
+*.log
+.DS_Store
